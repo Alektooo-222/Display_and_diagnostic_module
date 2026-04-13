@@ -1,0 +1,24 @@
+# ninja log v5
+17	295	7966541211458014	CMakeFiles/Test_freck.dir/Core/Src/sysmem.c.obj	343781f47aae299e
+22	144	7966541209999241	CMakeFiles/Test_freck.dir/startup_stm32f103xb.s.obj	68d552b9e05d9cb2
+15	364	7966541212056416	CMakeFiles/Test_freck.dir/Core/Src/stm32f1xx_hal_msp.c.obj	274a83efef6e5722
+325	675	7966541215227932	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj	7a5adeb639c70ae2
+28	324	7966541211797111	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj	c5d5f39a1182d0d9
+25	339	7966541211866924	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj	500097cdd82823db
+12	328	7966541211846974	CMakeFiles/Test_freck.dir/Core/Src/stm32f1xx_it.c.obj	2f45c5d99f4124cb
+9	405	7966541212415456	CMakeFiles/Test_freck.dir/Core/Src/tim.c.obj	eab59eb67aa55900
+3	402	7966541212405487	CMakeFiles/Test_freck.dir/Core/Src/main.c.obj	45971ad2d3efb8ce
+6	368	7966541212186071	CMakeFiles/Test_freck.dir/Core/Src/gpio.c.obj	261acfc6f63de056
+20	473	7966541213402819	CMakeFiles/Test_freck.dir/Core/Src/syscalls.c.obj	1d5768c098fff60f
+339	700	7966541215507183	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj	a4d9527c89604952
+328	760	7966541215786441	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj	45ce302dd4431fe5
+402	797	7966541216374860	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj	7fc213433fc714b1
+145	807	7966541216524459	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj	ed524f311f3613f9
+364	821	7966541216773796	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj	7abf4db5fd88670f
+405	833	7966541216843611	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj	ac96feadd610f8ea
+474	864	7966541217397617	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj	a943cd9af7a2fbd4
+296	834	7966541216713955	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj	d797c695e5a29e06
+368	847	7966541217202646	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj	dd9b3dc1eacfe832
+700	951	7966541218285714	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj	c2a5c8544a715551
+675	970	7966541218470872	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj	381a1127db98859
+970	1136	7966541219980244	Test_freck.elf	a3d9830a7900f8c

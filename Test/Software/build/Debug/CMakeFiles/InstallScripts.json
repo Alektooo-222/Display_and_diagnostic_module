@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

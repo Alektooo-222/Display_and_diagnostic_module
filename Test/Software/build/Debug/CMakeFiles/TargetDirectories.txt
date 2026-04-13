@@ -1,0 +1,6 @@
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/CMakeFiles/Test_freck.dir
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/CMakeFiles/edit_cache.dir
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/CMakeFiles/rebuild_cache.dir
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/GitHub/Display_and_diagnostic_module/Test/Software/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

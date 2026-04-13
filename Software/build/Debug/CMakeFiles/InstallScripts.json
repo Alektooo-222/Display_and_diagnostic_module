@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/swoTrace/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/dwt/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/Adafruit_ST7796S_kbv/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/Motion_State_Estimator/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/Touch_xpt2046/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/W25Qxx/cmake_install.cmake",
+		"C:/GitHub/Display_and_diagnostic_module/Software/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

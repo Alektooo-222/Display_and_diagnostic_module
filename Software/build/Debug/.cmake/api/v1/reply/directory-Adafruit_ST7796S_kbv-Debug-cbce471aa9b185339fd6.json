@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "Adafruit_ST7796S_kbv",
+		"source" : "Adafruit_ST7796S_kbv"
+	}
+}
